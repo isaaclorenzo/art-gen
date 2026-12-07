@@ -1,0 +1,1596 @@
+{
+ "_nota": "Fuentes de licencia abierta verificadas en el registro de npm (Fontsource) el 2026-11-14. 'spent' = gastada como voz por defecto: úsala solo con un motivo escrito. Revisa este archivo cada seis meses.",
+ "fonts": [
+  {
+   "family": "Anybody",
+   "slug": "anybody",
+   "character": "ancha",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Archivo",
+   "slug": "archivo",
+   "character": "ancha",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Encode Sans",
+   "slug": "encode-sans",
+   "character": "ancha",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Geologica",
+   "slug": "geologica",
+   "character": "ancha",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Hubot Sans",
+   "slug": "hubot-sans",
+   "character": "ancha",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Pathway Extreme",
+   "slug": "pathway-extreme",
+   "character": "ancha",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Saira",
+   "slug": "saira",
+   "character": "ancha",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Sofia Sans",
+   "slug": "sofia-sans",
+   "character": "ancha",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Alumni Sans",
+   "slug": "alumni-sans",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Anton",
+   "slug": "anton",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Antonio",
+   "slug": "antonio",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Archivo Narrow",
+   "slug": "archivo-narrow",
+   "character": "condensada",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Barlow Condensed",
+   "slug": "barlow-condensed",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Barlow Semi Condensed",
+   "slug": "barlow-semi-condensed",
+   "character": "condensada",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bebas Neue",
+   "slug": "bebas-neue",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": true
+  },
+  {
+   "family": "Big Shoulders",
+   "slug": "big-shoulders",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Fjalla One",
+   "slug": "fjalla-one",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "League Gothic",
+   "slug": "league-gothic",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Oswald",
+   "slug": "oswald",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Pathway Gothic One",
+   "slug": "pathway-gothic-one",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Saira Condensed",
+   "slug": "saira-condensed",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Six Caps",
+   "slug": "six-caps",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Sofia Sans Condensed",
+   "slug": "sofia-sans-condensed",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Sofia Sans Extra Condensed",
+   "slug": "sofia-sans-extra-condensed",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Teko",
+   "slug": "teko",
+   "character": "condensada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Abril Fatface",
+   "slug": "abril-fatface",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bellefair",
+   "slug": "bellefair",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bodoni Moda",
+   "slug": "bodoni-moda",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "DM Serif Display",
+   "slug": "dm-serif-display",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": true
+  },
+  {
+   "family": "Gloock",
+   "slug": "gloock",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Playfair Display",
+   "slug": "playfair-display",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Prata",
+   "slug": "prata",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Rozha One",
+   "slug": "rozha-one",
+   "character": "didona",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Aleo",
+   "slug": "aleo",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Alfa Slab One",
+   "slug": "alfa-slab-one",
+   "character": "egipcia",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Arvo",
+   "slug": "arvo",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Besley",
+   "slug": "besley",
+   "character": "egipcia",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Bitter",
+   "slug": "bitter",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Josefin Slab",
+   "slug": "josefin-slab",
+   "character": "egipcia",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Kreon",
+   "slug": "kreon",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Roboto Serif",
+   "slug": "roboto-serif",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Roboto Slab",
+   "slug": "roboto-slab",
+   "character": "egipcia",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Rokkitt",
+   "slug": "rokkitt",
+   "character": "egipcia",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Young Serif",
+   "slug": "young-serif",
+   "character": "egipcia",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Zilla Slab",
+   "slug": "zilla-slab",
+   "character": "egipcia",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bowlby One",
+   "slug": "bowlby-one",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Climate Crisis",
+   "slug": "climate-crisis",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Dela Gothic One",
+   "slug": "dela-gothic-one",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Krona One",
+   "slug": "krona-one",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Lexend Zetta",
+   "slug": "lexend-zetta",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Michroma",
+   "slug": "michroma",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Rubik Mono One",
+   "slug": "rubik-mono-one",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Syncopate",
+   "slug": "syncopate",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Tilt Warp",
+   "slug": "tilt-warp",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Unbounded",
+   "slug": "unbounded",
+   "character": "expandida",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Gantari",
+   "slug": "gantari",
+   "character": "geometrica",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Jost",
+   "slug": "jost",
+   "character": "geometrica",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Kumbh Sans",
+   "slug": "kumbh-sans",
+   "character": "geometrica",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Lexend",
+   "slug": "lexend",
+   "character": "geometrica",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Red Hat Display",
+   "slug": "red-hat-display",
+   "character": "geometrica",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Red Hat Text",
+   "slug": "red-hat-text",
+   "character": "geometrica",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Urbanist",
+   "slug": "urbanist",
+   "character": "geometrica",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Grenze Gotisch",
+   "slug": "grenze-gotisch",
+   "character": "gotica",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Pirata One",
+   "slug": "pirata-one",
+   "character": "gotica",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "UnifrakturMaguntia",
+   "slug": "unifrakturmaguntia",
+   "character": "gotica",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bai Jamjuree",
+   "slug": "bai-jamjuree",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bricolage Grotesque",
+   "slug": "bricolage-grotesque",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Chivo",
+   "slug": "chivo",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Darker Grotesque",
+   "slug": "darker-grotesque",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Familjen Grotesk",
+   "slug": "familjen-grotesk",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Funnel Display",
+   "slug": "funnel-display",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Funnel Sans",
+   "slug": "funnel-sans",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Hanken Grotesk",
+   "slug": "hanken-grotesk",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Host Grotesk",
+   "slug": "host-grotesk",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Instrument Sans",
+   "slug": "instrument-sans",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Inter Tight",
+   "slug": "inter-tight",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Karla",
+   "slug": "karla",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Mona Sans",
+   "slug": "mona-sans",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Onest",
+   "slug": "onest",
+   "character": "grotesca",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Reddit Sans",
+   "slug": "reddit-sans",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Rethink Sans",
+   "slug": "rethink-sans",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Schibsted Grotesk",
+   "slug": "schibsted-grotesk",
+   "character": "grotesca",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Wix Madefor Display",
+   "slug": "wix-madefor-display",
+   "character": "grotesca",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Wix Madefor Text",
+   "slug": "wix-madefor-text",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Work Sans",
+   "slug": "work-sans",
+   "character": "grotesca",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Albert Sans",
+   "slug": "albert-sans",
+   "character": "humanista",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Asap",
+   "slug": "asap",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Atkinson Hyperlegible",
+   "slug": "atkinson-hyperlegible",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Atkinson Hyperlegible Next",
+   "slug": "atkinson-hyperlegible-next",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Be Vietnam Pro",
+   "slug": "be-vietnam-pro",
+   "character": "humanista",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Cabin",
+   "slug": "cabin",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Commissioner",
+   "slug": "commissioner",
+   "character": "humanista",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Figtree",
+   "slug": "figtree",
+   "character": "humanista",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Fira Sans",
+   "slug": "fira-sans",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Golos Text",
+   "slug": "golos-text",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Overpass",
+   "slug": "overpass",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Public Sans",
+   "slug": "public-sans",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Source Sans 3",
+   "slug": "source-sans-3",
+   "character": "humanista",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Forum",
+   "slug": "forum",
+   "character": "incisa",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Marcellus",
+   "slug": "marcellus",
+   "character": "incisa",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Azeret Mono",
+   "slug": "azeret-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Chivo Mono",
+   "slug": "chivo-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Commit Mono",
+   "slug": "commit-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Courier Prime",
+   "slug": "courier-prime",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Cutive Mono",
+   "slug": "cutive-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "DM Mono",
+   "slug": "dm-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Fira Code",
+   "slug": "fira-code",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Fragment Mono",
+   "slug": "fragment-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Geist Mono",
+   "slug": "geist-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "IBM Plex Mono",
+   "slug": "ibm-plex-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": true
+  },
+  {
+   "family": "JetBrains Mono",
+   "slug": "jetbrains-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Kode Mono",
+   "slug": "kode-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Major Mono Display",
+   "slug": "major-mono-display",
+   "character": "mono",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Martian Mono",
+   "slug": "martian-mono",
+   "character": "mono",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Recursive",
+   "slug": "recursive",
+   "character": "mono",
+   "roles": [
+    "mono",
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Red Hat Mono",
+   "slug": "red-hat-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Reddit Mono",
+   "slug": "reddit-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Sometype Mono",
+   "slug": "sometype-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Source Code Pro",
+   "slug": "source-code-pro",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Space Mono",
+   "slug": "space-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": true
+  },
+  {
+   "family": "Spline Sans Mono",
+   "slug": "spline-sans-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Syne Mono",
+   "slug": "syne-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Victor Mono",
+   "slug": "victor-mono",
+   "character": "mono",
+   "roles": [
+    "mono"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Xanh Mono",
+   "slug": "xanh-mono",
+   "character": "mono",
+   "roles": [
+    "mono",
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Baloo 2",
+   "slug": "baloo-2",
+   "character": "redondeada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Fredoka",
+   "slug": "fredoka",
+   "character": "redondeada",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "M PLUS Rounded 1c",
+   "slug": "m-plus-rounded-1c",
+   "character": "redondeada",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Varela Round",
+   "slug": "varela-round",
+   "character": "redondeada",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Zen Maru Gothic",
+   "slug": "zen-maru-gothic",
+   "character": "redondeada",
+   "roles": [
+    "display",
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bagel Fat One",
+   "slug": "bagel-fat-one",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Bungee",
+   "slug": "bungee",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Caprasimo",
+   "slug": "caprasimo",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Gasoek One",
+   "slug": "gasoek-one",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Rammetto One",
+   "slug": "rammetto-one",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Shrikhand",
+   "slug": "shrikhand",
+   "character": "retro",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Alegreya",
+   "slug": "alegreya",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Brygada 1918",
+   "slug": "brygada-1918",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Cardo",
+   "slug": "cardo",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Cormorant Garamond",
+   "slug": "cormorant-garamond",
+   "character": "romana",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Crimson Pro",
+   "slug": "crimson-pro",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "EB Garamond",
+   "slug": "eb-garamond",
+   "character": "romana",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Fraunces",
+   "slug": "fraunces",
+   "character": "romana",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Gelasio",
+   "slug": "gelasio",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Instrument Serif",
+   "slug": "instrument-serif",
+   "character": "romana",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": true
+  },
+  {
+   "family": "Libre Caslon Display",
+   "slug": "libre-caslon-display",
+   "character": "romana",
+   "roles": [
+    "display"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Libre Caslon Text",
+   "slug": "libre-caslon-text",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Literata",
+   "slug": "literata",
+   "character": "romana",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Lora",
+   "slug": "lora",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Merriweather",
+   "slug": "merriweather",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Newsreader",
+   "slug": "newsreader",
+   "character": "romana",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": true
+  },
+  {
+   "family": "Noto Serif Display",
+   "slug": "noto-serif-display",
+   "character": "romana",
+   "roles": [
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Petrona",
+   "slug": "petrona",
+   "character": "romana",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Piazzolla",
+   "slug": "piazzolla",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Source Serif 4",
+   "slug": "source-serif-4",
+   "character": "romana",
+   "roles": [
+    "text",
+    "display"
+   ],
+   "variable": true,
+   "spent": false
+  },
+  {
+   "family": "Spectral",
+   "slug": "spectral",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": false,
+   "spent": false
+  },
+  {
+   "family": "Vollkorn",
+   "slug": "vollkorn",
+   "character": "romana",
+   "roles": [
+    "text"
+   ],
+   "variable": true,
+   "spent": false
+  }
+ ]
+}
